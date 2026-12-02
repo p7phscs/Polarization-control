@@ -22,7 +22,6 @@ Ele junta as duas versões usadas no laboratório:
 |---|---|---|
 | Raspberry Pi | executa o controle | — |
 | ADS1115 (0x48) | lê os detectores | A0 = H, A1 = V, A2 = D, A3 = A |
-| 2º ADS1115 (opcional) | lê L e R | A0 = L, A1 = R |
 | Thorlabs MPC320 | 3 paddles | USB (padrão `/dev/ttyUSB0`) |
 
 ## Instalação
